@@ -1,0 +1,9 @@
+{
+  "name": "AI Knowledge Bot",
+  "description": "An AI-powered chatbot that uses a local knowledge base (data.txt) to answer customer questions, featuring a modern chat widget and persistent memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "chat",
+    "ai_integration"
+  ]
+}

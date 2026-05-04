@@ -1,0 +1,24 @@
+# AI Knowledge Bot - Company Information
+
+## About Us
+AI Knowledge Bot is a leading provider of intelligent customer service solutions. We specialize in building custom AI agents that help businesses automate their support and improve customer satisfaction.
+
+## Our Mission
+To make advanced AI technology accessible and useful for every business, regardless of their size.
+
+## Services
+1. **Custom AI Chatbots**: Tailored bots trained on your specific business data.
+2. **Knowledge Base Integration**: We turn your manuals and support docs into interactive AI.
+3. **24/7 Customer Support Automation**: Instant answers for your customers at any time.
+
+## Contact Information
+- **Email**: support@aiknowledgebot.example.com
+- **Phone**: +1 (555) 123-4567
+- **WhatsApp**: +1 (555) 123-4567 (Official API Bot)
+- **Address**: 123 AI Lane, Silicon Valley, CA 94025
+
+## Frequently Asked Questions
+- **How does the bot learn?** It uses a data.txt file or your existing documentation to understand your business.
+- **Is it secure?** Yes, we use enterprise-grade encryption and secure API connections.
+- **Can I customize the look?** Absolutely! The chat widget's appearance can be fully branded.
+- **What languages are supported?** Our bots are multi-lingual and can communicate in over 50 languages.
